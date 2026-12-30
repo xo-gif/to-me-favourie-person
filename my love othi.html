@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Othi ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+background:#180b18;
+color:white;
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+}
+
+.background{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 15% 20%,#a52d6144,transparent 35%),
+radial-gradient(circle at 85% 75%,#d65a8b33,transparent 40%),
+linear-gradient(135deg,#180b18,#301326,#100b17);
+z-index:-2;
+}
+
+.stars{
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+to{opacity:.15;transform:scale(1.8)}
+}
+
+.heart{
+position:fixed;
+bottom:-30px;
+color:#ff83b4;
+animation:float 7s linear forwards;
+pointer-events:none;
+z-index:5;
+}
+
+@keyframes float{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.container{
+min-height:100vh;
+padding:60px 20px;
+display:flex;
+align-items:center;
+flex-direction:column;
+text-align:center;
+}
+
+.top{
+font-size:10px;
+letter-spacing:6px;
+color:#e9a1bd;
+margin-top:35px;
+}
+
+h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(42px,9vw,75px);
+font-weight:500;
+color:#ffe0ec;
+margin-top:35px;
+text-shadow:0 0 35px #ed669b;
+}
+
+.year{
+font-size:22px;
+letter-spacing:15px;
+color:#e7a2bd;
+margin:12px 0 25px;
+}
+
+.crown{
+font-size:40px;
+margin:15px;
+}
+
+.love{
+font-family:'Great Vibes',cursive;
+font-size:45px;
+color:#ffb6d0;
+margin:15px;
+}
+
+.btn{
+margin-top:25px;
+padding:16px 30px;
+border-radius:40px;
+border:1px solid #f5a6c4;
+background:linear-gradient(120deg,#a52d61,#e66c9e);
+color:white;
+font-family:inherit;
+font-size:12px;
+letter-spacing:2px;
+cursor:pointer;
+box-shadow:0 0 25px #d64d8555;
+transition:.3s;
+}
+
+.btn:hover{transform:scale(1.07)}
+
+#letter{
+display:none;
+width:100%;
+max-width:750px;
+margin:60px auto;
+padding:35px 25px;
+border:1px solid #d77b9e;
+border-radius:25px;
+background:linear-gradient(145deg,#3a1c30,#211323);
+box-shadow:0 0 60px #db639044;
+text-align:left;
+animation:appear 1s ease;
+}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(30px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.label{
+text-align:center;
+color:#e9a1bd;
+font-size:10px;
+letter-spacing:5px;
+}
+
+.name{
+font-family:'Great Vibes',cursive;
+font-size:65px;
+color:#ffb7d0;
+text-align:center;
+margin:15px 0;
+}
+
+.line{
+height:1px;
+width:70%;
+background:linear-gradient(90deg,transparent,#e99ab8,transparent);
+margin:25px auto;
+}
+
+.message{
+color:#ffe1eb;
+font-size:14px;
+line-height:2.2;
+white-space:pre-wrap;
+overflow-wrap:anywhere;
+}
+
+.end{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:24px;
+color:#ffb6d0;
+margin-top:35px;
+}
+
+footer{
+font-size:10px;
+letter-spacing:4px;
+color:#bd7894;
+margin-top:60px;
+}
+
+@media(max-width:500px){
+#letter{padding:25px 17px}
+.message{font-size:12px;line-height:2}
+.name{font-size:55px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+<div class="top">A NEW YEAR · A SPECIAL PERSON · A SPECIAL LOVE</div>
+
+<h1>Happy New Year</h1>
+
+<div class="year">2027</div>
+
+<div class="crown">👑</div>
+
+<div class="love">For My Favorite Person</div>
+
+<p style="color:#e9c2d1;font-size:12px;margin-top:15px">
+A LITTLE SURPRISE MADE WITH LOVE ♡
+</p>
+
+<button class="btn" onclick="openLetter()">
+OPEN YOUR NEW YEAR GIFT 💌
+</button>
+
+<section id="letter">
+
+<div class="label">A MESSAGE FROM MY HEART</div>
+
+<div class="name">Othi ♡</div>
+
+<div class="line"></div>
+
+<div class="message">Happy new year babyyy
+Fr7ana 7it nta f 7yati bzzff ldraja mb9itchi n9dar nkml nhari bla bik and hope mykonch hada 5ir 3am bina w andd li bchit n9ol howa knbghiikkk bzzzf ktr mli t5aylo m7doda 7it nta f7yati w d51lti liha w zyinti liya dnyaa 3mri nfart fikkk or smthing …u’re special to me bzzzff rah mt9darchi t5aayeelll 9daaachh knbghiiikk anaaa w bzzffff tay9a fik ti9a mknti9chi fiha f ta 7edd w 3arfak mt5ybnichh 
+Ntaa lwa7id li n9dar nkon m3ah real f kolchi fiya machi 7it knbghik or ktfhamni naah 7it nta m7kmtich 3liya w 3amrak m9lti liya skti wla driti liya rasi … bkatrat mknbghik lhada kn7sha 9lila f 7a9ek w bazff ta hadchi kn7so 9lil 7it ma3ert kn7es bli tstahel ma 7seennn andd nta mhm liya bzff bzzf 7aja w7ida li ktkon f bali 24/7 howa bna dima mfkrak 3mri nsitk dima kn9ol ach kaydir wach 3iyan wach kala wach n3es mzyan 3a9li 5dam m3ak ktr mli 5dam m3a ta chi 7ad ldraja wlit kn3rfak gha mn notification wach nta wla la gha mn sot dyalha m3ert 3laachh miii fin ktkon nta li msift kn7sha ktbdal w bzzzzzffff mhmmm lii bbghiiitt n9oooll howaaaaa nta everything f 7yati nta mhm ktr mn aya 7ad f 7yati nta howa lwl dima f 39liii w knbghikkk bwzzf bzzff bzzfff anddd happy new yearrrrrr and knbghiiiikkkkkk</div>
+
+<div class="line"></div>
+
+<div class="end">
+I HOPE WE HAVE A BEAUTIFUL YEAR TOGETHER ❤️
+</div>
+
+</section>
+
+<footer>MADE WITH LOVE · 2027</footer>
+
+</div>
+
+<script>
+const stars=document.getElementById('stars');
+
+for(let i=0;i<110;i++){
+let s=document.createElement('div');
+s.className='star';
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.width=(Math.random()*3+1)+'px';
+s.style.height=s.style.width;
+s.style.animationDelay=Math.random()*3+'s';
+stars.appendChild(s);
+}
+
+function makeHeart(){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML=['♥','♡','💗','✦'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+h.style.animationDuration=(5+Math.random()*5)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),10000);
+}
+
+setInterval(makeHeart,450);
+
+function openLetter(){
+let letter=document.getElementById('letter');
+letter.style.display='block';
+document.querySelector('.btn').style.display='none';
+letter.scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script>
+
+</body>
+</html>
